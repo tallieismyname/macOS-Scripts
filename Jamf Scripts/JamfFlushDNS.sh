@@ -1,4 +1,7 @@
 #!/bin/zsh
+
+#Fixes split-DNS glitches, stale records, or minor Wi-Fi/VPN resolution hiccups without requiring a full reboot.
+
 set -euo pipefail
 
 echo "Flushing macOS DNS cache..."
